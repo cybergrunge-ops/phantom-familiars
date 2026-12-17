@@ -1,0 +1,13 @@
+{
+  "criteria": {
+    "crafted": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "cg_phantom_familiars:phantom_diary"
+      }
+    }
+  },
+  "rewards": {
+    "function": "cg_phantom_familiars:diary/crafted"
+  }
+}

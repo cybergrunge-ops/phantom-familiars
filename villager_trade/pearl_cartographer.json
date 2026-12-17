@@ -1,0 +1,37 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 3
+  },
+  "gives": {
+    "id": "minecraft:disc_fragment_5",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "cg_phantom_familiars": {
+          "pearl": 1
+        }
+      },
+      "minecraft:item_name": "Phantom Pearl",
+      "minecraft:item_model": "cg_phantom_familiars:phantom_pearl"
+    }
+  },
+  "max_uses": 6,
+  "xp": 5,
+  "reputation_discount": 0.05,
+  "merchant_predicate": {
+    "type": "minecraft:location_check",
+    "predicate": {
+      "biomes": [
+        "minecraft:snowy_plains",
+        "minecraft:snowy_taiga",
+        "minecraft:taiga",
+        "minecraft:old_growth_pine_taiga",
+        "minecraft:old_growth_spruce_taiga",
+        "minecraft:ice_spikes",
+        "minecraft:grove",
+        "minecraft:snowy_slopes"
+      ]
+    }
+  }
+}

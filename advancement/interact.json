@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "go": {
+      "trigger": "minecraft:player_interacted_with_entity"
+    }
+  },
+  "rewards": {
+    "function": "cg_phantom_familiars:taming/interact"
+  }
+}

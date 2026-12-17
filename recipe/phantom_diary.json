@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:disc_fragment_5",
+    ["minecraft:book", "minecraft:writable_book"]
+  ],
+  "result": {
+    "id": "minecraft:written_book",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {"cg_phantom_familiars": {"placeholder": true}},
+      "minecraft:item_model": "cg_phantom_familiars:phantom_diary",
+      "minecraft:written_book_content": {"title": "Phantom Diary", "author": "Phantom Familiars", "pages": ["..."]}
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+

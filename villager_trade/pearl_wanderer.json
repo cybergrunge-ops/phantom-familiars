@@ -1,0 +1,7 @@
+{
+  "wants": {"id": "minecraft:emerald", "count": 1},
+  "gives":{"id":"minecraft:disc_fragment_5","count":1,"components":{"minecraft:custom_data":{"cg_phantom_familiars":{"pearl":1}},"minecraft:item_name":"Phantom Pearl","minecraft:item_model":"cg_phantom_familiars:phantom_pearl"}},
+  "max_uses": 9,
+  "xp": 1,
+  "reputation_discount": 0.0
+}
