@@ -1,0 +1,1 @@
+give @s minecraft:echo_shard[minecraft:custom_data={cg_phantom_familiars:{necklace:1b}},minecraft:max_stack_size=1,minecraft:max_damage=3,minecraft:damage=1,minecraft:item_name="Phantom Necklace",minecraft:item_model="cg_phantom_familiars:necklace"]
