@@ -1,0 +1,4 @@
+# macro bn bl pace agility dex sec hearts: builds the page, puts the name in, adds it to the book. numbers are written in as plain text, so it is a snapshot
+$data modify storage cg_phantom_familiars:t pg set value {text:"",extra:[{text:"",bold:1b,color:"$(bn)",extra:[]},{text:"\n\nPace ",color:"$(bl)"},{text:"$(pace)",color:"#2e7d32"},{text:"\nAgility ",color:"$(bl)"},{text:"$(agility)",color:"#2e7d32"},{text:"\nDexterity ",color:"$(bl)"},{text:"$(dex)",color:"#2e7d32"},{text:"\nPatience ",color:"$(bl)"},{text:"$(sec)s",color:"#2e7d32"},{text:"\nHealth ",color:"$(bl)"},{text:"$(hearts)",color:"#2e7d32"},{text:" hearts",color:"$(bl)"}]}
+data modify storage cg_phantom_familiars:t pg.extra[0].extra append from storage cg_phantom_familiars:t e.name
+data modify storage cg_phantom_familiars:t book.components."minecraft:written_book_content".pages append from storage cg_phantom_familiars:t pg
