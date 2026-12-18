@@ -3,7 +3,7 @@ The design goal is a functional middle ground between happy ghast and elytra wit
 
 ## Install
 
-For the datapack version, simply add the datapack to a new or existing world by drag and drop and activate the resource pack. The Fabric mod currently just bundles the datapack and resource pack, but of course requires Fabric API. For servers, ensuring players have the resource pack is up to you - the pack will still function if the server has it but a client doesn't, it just will look janky and custom items will revert to fallbacks.
+this is just the datapack source code. the resource pack is hosted on modrinth.
 
 <h2>Finding A Phantom</h2>
 In this version, every phantom you meet can be befriended. They spawn and behave the way normal phantoms do, just somewhat larger and stronger.
